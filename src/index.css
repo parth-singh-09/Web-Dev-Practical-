@@ -1,0 +1,51 @@
+:root {
+  --transition-speed: 0.5s;
+  --radius: 8px;
+}
+
+:root[data-theme="light"] {
+  --bg-color: #fafafa;
+  --card-color: #ffffff;
+  --font-color: #222222;
+  --line-color: #dcdcdc;
+}
+
+:root[data-theme="dark"] {
+  --bg-color: #121212;
+  --card-color: #1e1e1e;
+  --font-color: #e8e6e3;
+  --line-color: #333333;
+}
+
+
+body {
+  margin: 0;
+  height: 100vh;            
+  display: flex;             
+  justify-content: center;   
+  align-items: center;       
+
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--font-color);
+
+  transition: background-color var(--transition-speed) ease,
+              color var(--transition-speed) ease;
+}
+
+
+.container {
+  background: var(--card-color);
+  border: 1px solid var(--line-color);
+  border-radius: var(--radius);
+  padding: 106px;
+  margin: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: all var(--transition-speed) ease;
+}
+
+
+.container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
